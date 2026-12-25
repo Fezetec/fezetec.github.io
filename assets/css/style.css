@@ -962,9 +962,6 @@ p {
   background-position: right center;
 }
 
-#company-about .text {
-	color: #fff;
-}
 
 /*===========================
 	VIDEO COUNTER css 
@@ -2170,4 +2167,126 @@ only screen and (min-width: 768px) and (max-width: 991px),
 
 .pb-225 {
   padding-bottom: 225px;
+}
+
+/*===========================
+  VBOLT STUDIO
+===========================*/
+/* Bølgen har fast høyde, og alt under er petrol. Da havner lenkene aldri på hvitt. */
+.footer-area {
+  padding-top: 130px;
+}
+
+.footer-area::before {
+  height: 100%;
+  background-image: url(../images/footer/footer-bg.svg), linear-gradient(#004953, #004953);
+  background-repeat: no-repeat;
+  background-position: top center, bottom center;
+  background-size: calc(100% + 4px) 380px, 100% calc(100% - 378px);
+}
+
+@media (max-width: 767px) {
+  .footer-area {
+    padding-top: 60px;
+  }
+
+  .footer-area::before {
+    background-size: calc(100% + 4px) 240px, 100% calc(100% - 238px);
+  }
+}
+
+.header-hero-image .studio-hero {
+  width: 100%;
+  max-width: 860px;
+}
+
+/* Liten etikett over produktnavn */
+.product-tag {
+  display: block;
+  margin-top: 14px;
+  font-weight: 700;
+  color: #0b6470;
+}
+
+.product-tag + .title {
+  padding-top: 0;
+}
+
+.about-image img {
+  max-width: 100%;
+}
+
+#game .about-image img {
+  max-width: 460px;
+  width: 100%;
+}
+
+.feature-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: 40px;
+}
+
+.about-content .feature-links .main-btn {
+  margin-top: 0;
+}
+
+.text-link {
+  font-weight: 700;
+  color: #004953;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.text-link:hover {
+  color: #0b6470;
+}
+
+/* Slik jobber vi */
+.ways {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ways li {
+  display: flex;
+  gap: 20px;
+}
+
+.way-icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 50px;
+  font-size: 22px;
+  color: #fff;
+  background: #004953;
+  -webkit-clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+  clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+}
+
+.way-title {
+  font-size: 20px;
+}
+
+.ways .text {
+  margin-top: 4px;
+}
+
+/* Fast meny skal ikke dekke overskriftene */
+section[id] {
+  scroll-margin-top: 30px;
+}
+
+/* Like høye kort */
+#services .single-services {
+  height: calc(100% - 30px);
 }

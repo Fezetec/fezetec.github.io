@@ -19,10 +19,10 @@
 
     if (window.pageYOffset > sticky) {
       header_navbar.classList.add("sticky");
-      logo.src = "assets/images/logo/alvar-logo-black.svg";
+      logo.src = "assets/images/logo/vbolt-symbol-petrol.svg";
     } else {
       header_navbar.classList.remove("sticky");
-      logo.src = "assets/images/logo/alvar-logo-white.svg";
+      logo.src = "assets/images/logo/vbolt-symbol-white.svg";
     }
 
     // show or hide the back-top-top button
@@ -90,25 +90,6 @@
   navbarToggler.addEventListener("click", function () {
     navbarToggler.classList.toggle("active");
   });
-
-  // ========= glightbox
-  const myGallery = GLightbox({
-    href: "https://www.youtube.com/watch?v=CFIyr2A_Db0",
-    type: "video",
-    source: "youtube", //vimeo, youtube or local
-    width: 900,
-    autoplayVideos: true,
-  });
-
-  //====== counter up
-  const cu = new counterUp({
-    start: 0,
-    duration: 2000,
-    intvalues: true,
-    interval: 100,
-    append: "k",
-  });
-  cu.start();
 
   //=====  WOW active
   new WOW().init();
